@@ -1,42 +1,42 @@
 {
   "(USD) US Dollar": {
-    "Buying Rate (PHP)": 63.8,
-    "Selling Rate (PHP)": 64.3
+    "Buying Rate (PHP)": 63.85,
+    "Selling Rate (PHP)": 64.35
   },
   "(EUR) Euro": {
-    "Buying Rate (PHP)": 67.1582,
-    "Selling Rate (PHP)": 70.5255
+    "Buying Rate (PHP)": 66.9809,
+    "Selling Rate (PHP)": 69.9595
   },
   "(JPY) Japanese Yen": {
-    "Buying Rate (PHP)": 0.3888,
-    "Selling Rate (PHP)": 0.4082
+    "Buying Rate (PHP)": 0.3879,
+    "Selling Rate (PHP)": 0.4052
   },
   "(HKD) Hong Kong Dollar": {
-    "Buying Rate (PHP)": 8.081,
-    "Selling Rate (PHP)": 8.3168
+    "Buying Rate (PHP)": 8.0875,
+    "Selling Rate (PHP)": 8.2785
   },
   "(AUD) Australian Dollar": {
-    "Buying Rate (PHP)": 40.545,
-    "Selling Rate (PHP)": 42.5804
+    "Buying Rate (PHP)": 40.5575,
+    "Selling Rate (PHP)": 42.3568
   },
   "(SGD) Singapore Dollar": {
-    "Buying Rate (PHP)": 48.6427,
-    "Selling Rate (PHP)": 50.0717
+    "Buying Rate (PHP)": 48.6548,
+    "Selling Rate (PHP)": 49.8081
   },
   "(CAD) Canadian Dollar": {
-    "Buying Rate (PHP)": 43.8812,
-    "Selling Rate (PHP)": 45.1656
+    "Buying Rate (PHP)": 43.9578,
+    "Selling Rate (PHP)": 45.0028
   },
   "(GBP) British Pound": {
-    "Buying Rate (PHP)": 80.1076,
-    "Selling Rate (PHP)": 84.1326
+    "Buying Rate (PHP)": 80.1638,
+    "Selling Rate (PHP)": 83.7287
   },
   "(CHF) Swiss Franc": {
-    "Buying Rate (PHP)": 72.3982,
-    "Selling Rate (PHP)": 76.0317
+    "Buying Rate (PHP)": 72.2498,
+    "Selling Rate (PHP)": 75.4743
   },
   "(CNY) Chinese Yuan*": {
-    "Buying Rate (PHP)": 9.4446,
-    "Selling Rate (PHP)": 9.7212
+    "Buying Rate (PHP)": 9.451,
+    "Selling Rate (PHP)": 9.676
   }
 }
